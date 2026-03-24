@@ -1,0 +1,13 @@
+spark:
+  app_name: "Relatório Final"
+
+paths:
+  pagamentos: "./data-engineering-pyspark/data/input/dataset-json-pagamentos/data/pagamentos"
+  pedidos: "./data-engineering-pyspark/data/input/datasets-csv-pedidos/data/pedidos/"
+  output: "./data-engineering-pyspark/data/output/dados_fraude"
+
+file_options:
+  pedidos_csv:
+    compression: "gzip"
+    header: True
+    sep: ";"

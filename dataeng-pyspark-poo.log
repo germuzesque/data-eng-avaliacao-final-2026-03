@@ -1,0 +1,67 @@
+2026-03-22 22:51:48 - root - INFO - Logging configurado.
+2026-03-22 22:51:48 - __main__ - INFO - Obtido o app name: Relatório Final
+2026-03-22 22:51:57 - pipeline.pipeline - INFO - Pipeline iniciado...
+2026-03-22 22:51:57 - pipeline.pipeline - INFO - Abrindo o dataframe de pagamentos
+2026-03-22 22:51:57 - pipeline.pipeline - INFO - Obtido o path de pagamentos: ./data-engineering-pyspark/data/input/dataset-json-pagamentos
+2026-03-22 22:51:57 - root - ERROR - FALHA CRÍTICA NO PIPELINE: [PATH_NOT_FOUND] Path does not exist: file:/home/ubuntu/environment/data-engineering-pyspark/data/input/dataset-json-pagamentos. SQLSTATE: 42K03
+2026-03-22 22:51:58 - root - INFO - Sessão Spark finalizada.
+2026-03-22 22:51:58 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-22 22:56:09 - root - INFO - Logging configurado.
+2026-03-22 22:56:09 - __main__ - INFO - Obtido o app name: Relatório Final
+2026-03-22 22:56:17 - pipeline.pipeline - INFO - Pipeline iniciado...
+2026-03-22 22:56:17 - pipeline.pipeline - INFO - Abrindo o dataframe de pagamentos
+2026-03-22 22:56:17 - pipeline.pipeline - INFO - Obtido o path de pagamentos: ./data-engineering-pyspark/data/input/dataset-json-pagamentos/data/pagamentos
+2026-03-22 22:56:22 - pipeline.pipeline - INFO - Abrindo o dataframe de pedidos
+2026-03-22 22:56:22 - pipeline.pipeline - INFO - 
+        Obtidos os seguintes parâmetros de pedidos: 
+        - path: ./data-engineering-pyspark/data/input/datasets-csv-pedidos/data/pedidos/
+        - compression: gzip
+        - header: True
+        - separator: ;
+        
+2026-03-22 22:56:22 - io_utils.data_handler - ERROR - Erro ao ler arquivo: [PATH_NOT_FOUND] Path does not exist: file:/home/ubuntu/environment/data-engineering-pyspark/data/input/datasets-csv-pedidos/data/pedidos. SQLSTATE: 42K03
+2026-03-22 22:56:22 - root - ERROR - FALHA CRÍTICA NO PIPELINE: [PATH_NOT_FOUND] Path does not exist: file:/home/ubuntu/environment/data-engineering-pyspark/data/input/datasets-csv-pedidos/data/pedidos. SQLSTATE: 42K03
+2026-03-22 22:56:22 - root - INFO - Sessão Spark finalizada.
+2026-03-22 22:56:22 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-22 22:56:55 - root - INFO - Logging configurado.
+2026-03-22 22:56:55 - __main__ - INFO - Obtido o app name: Relatório Final
+2026-03-22 22:57:03 - pipeline.pipeline - INFO - Pipeline iniciado...
+2026-03-22 22:57:03 - pipeline.pipeline - INFO - Abrindo o dataframe de pagamentos
+2026-03-22 22:57:03 - pipeline.pipeline - INFO - Obtido o path de pagamentos: ./data-engineering-pyspark/data/input/dataset-json-pagamentos/data/pagamentos
+2026-03-22 22:57:07 - pipeline.pipeline - INFO - Abrindo o dataframe de pedidos
+2026-03-22 22:57:07 - pipeline.pipeline - INFO - 
+        Obtidos os seguintes parâmetros de pedidos: 
+        - path: ./data-engineering-pyspark/data/input/datasets-csv-pedidos/data/pedidos/
+        - compression: gzip
+        - header: True
+        - separator: ;
+        
+2026-03-22 22:57:07 - pipeline.pipeline - INFO - Filtrando apenas pedidos de 2025 no dataframe de pedidos
+2026-03-22 22:57:08 - pipeline.pipeline - INFO - Filtrando apenas pedidos recusados sem fraude no dataframe de pagamentos
+2026-03-22 22:57:08 - pipeline.pipeline - INFO - Fazendo a junção dos dataframes
+2026-03-22 22:57:12 - pipeline.pipeline - INFO - Escrevendo o resultado em parquet
+2026-03-22 22:57:12 - pipeline.pipeline - INFO - Obtido o path de saída: ./data-engineering-pyspark/data/output/dados_fraude
+2026-03-22 22:57:16 - pipeline.pipeline - INFO - Pipeline concluído com sucesso!
+2026-03-22 22:57:16 - root - INFO - Sessão Spark finalizada.
+2026-03-22 22:57:16 - py4j.clientserver - INFO - Closing down clientserver connection
+2026-03-22 23:11:05 - root - INFO - Logging configurado.
+2026-03-22 23:11:05 - __main__ - INFO - Obtido o app name: Relatório Final
+2026-03-22 23:11:13 - pipeline.pipeline - INFO - Pipeline iniciado...
+2026-03-22 23:11:13 - pipeline.pipeline - INFO - Abrindo o dataframe de pagamentos
+2026-03-22 23:11:13 - pipeline.pipeline - INFO - Obtido o path de pagamentos: ./data-engineering-pyspark/data/input/dataset-json-pagamentos/data/pagamentos
+2026-03-22 23:11:17 - pipeline.pipeline - INFO - Abrindo o dataframe de pedidos
+2026-03-22 23:11:17 - pipeline.pipeline - INFO - 
+        Obtidos os seguintes parâmetros de pedidos: 
+        - path: ./data-engineering-pyspark/data/input/datasets-csv-pedidos/data/pedidos/
+        - compression: gzip
+        - header: True
+        - separator: ;
+        
+2026-03-22 23:11:18 - pipeline.pipeline - INFO - Filtrando apenas pedidos de 2025 no dataframe de pedidos
+2026-03-22 23:11:18 - pipeline.pipeline - INFO - Filtrando apenas pedidos recusados sem fraude no dataframe de pagamentos
+2026-03-22 23:11:19 - pipeline.pipeline - INFO - Fazendo a junção dos dataframes
+2026-03-22 23:11:23 - pipeline.pipeline - INFO - Escrevendo o resultado em parquet
+2026-03-22 23:11:23 - pipeline.pipeline - INFO - Obtido o path de saída: ./data-engineering-pyspark/data/output/dados_fraude
+2026-03-22 23:11:27 - pipeline.pipeline - INFO - Pipeline concluído com sucesso!
+2026-03-22 23:11:27 - root - INFO - Sessão Spark finalizada.
+2026-03-22 23:11:27 - py4j.clientserver - INFO - Closing down clientserver connection
